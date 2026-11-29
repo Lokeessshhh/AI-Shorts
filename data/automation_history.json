@@ -66,7 +66,8 @@
     "the bizarre reason why your brain loves college football scores more than other sports",
     "quantum banking negative twist",
     "the bizarre reason why your brain loves predicting sports outcomes",
-    "the surprising connection between video games and real world emotional resilience"
+    "the surprising connection between video games and real world emotional resilience",
+    "celebrate or cringe code edition"
   ],
   "clipped_youtube_ids": [
     "dNIef2fGLQY",
@@ -4145,6 +4146,33 @@
       "mode2": {},
       "errors": [],
       "total_batch_seconds": 76.9
+    },
+    {
+      "batch_id": "batch_20261129_122516",
+      "timestamp": "2026-11-29T12:25:16.501978",
+      "batch_dir": "/home/runner/work/AI-Shorts/AI-Shorts/output/batch_20261129_122516",
+      "modes_completed": [
+        "mode3"
+      ],
+      "total_videos": 1,
+      "mode1": {},
+      "mode2": {},
+      "errors": [],
+      "mode3": {
+        "status": "SUCCESS",
+        "title": "Celebrate or Cringe? Code Edition",
+        "video_path": "/home/runner/work/AI-Shorts/AI-Shorts/output/batch_20261129_122516/mode3/mode3_celebrate_or_cringe_code_edition_1795955118.mp4",
+        "metadata_path": "/home/runner/work/AI-Shorts/AI-Shorts/output/batch_20261129_122516/mode3/mode3_celebrate_or_cringe_code_edition_1795955118_metadata.txt",
+        "duration": 31.8,
+        "selected_clip": {
+          "video_path": "/home/runner/work/AI-Shorts/AI-Shorts/output/batch_20261129_122516/mode3/mode3_celebrate_or_cringe_code_edition_1795955118.mp4",
+          "metadata_path": "/home/runner/work/AI-Shorts/AI-Shorts/output/batch_20261129_122516/mode3/mode3_celebrate_or_cringe_code_edition_1795955118_metadata.txt",
+          "title": "Celebrate or Cringe? Code Edition",
+          "rank": 1,
+          "composite_upload_score": 96.0
+        }
+      },
+      "total_batch_seconds": 50.0
     }
   ],
   "last_updated": "2026-11-10T03:41:28.437558",
