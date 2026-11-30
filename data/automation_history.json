@@ -68,7 +68,8 @@
     "the bizarre reason why your brain loves predicting sports outcomes",
     "the surprising connection between video games and real world emotional resilience",
     "celebrate or cringe code edition",
-    "the bizarre reason why we fear missing out on streaming releases"
+    "the bizarre reason why we fear missing out on streaming releases",
+    "the hour css centering nightmare"
   ],
   "clipped_youtube_ids": [
     "dNIef2fGLQY",
@@ -4323,6 +4324,33 @@
       "mode2": {},
       "errors": [],
       "total_batch_seconds": 85.3
+    },
+    {
+      "batch_id": "batch_20261130_141451",
+      "timestamp": "2026-11-30T14:14:51.200749",
+      "batch_dir": "/home/runner/work/AI-Shorts/AI-Shorts/output/batch_20261130_141451",
+      "modes_completed": [
+        "mode3"
+      ],
+      "total_videos": 1,
+      "mode1": {},
+      "mode2": {},
+      "errors": [],
+      "mode3": {
+        "status": "SUCCESS",
+        "title": "The 6-Hour CSS Centering Nightmare",
+        "video_path": "/home/runner/work/AI-Shorts/AI-Shorts/output/batch_20261130_141451/mode3/mode3_the_6-hour_css_centering_nightmare_1796048096.mp4",
+        "metadata_path": "/home/runner/work/AI-Shorts/AI-Shorts/output/batch_20261130_141451/mode3/mode3_the_6-hour_css_centering_nightmare_1796048096_metadata.txt",
+        "duration": 30.3,
+        "selected_clip": {
+          "video_path": "/home/runner/work/AI-Shorts/AI-Shorts/output/batch_20261130_141451/mode3/mode3_the_6-hour_css_centering_nightmare_1796048096.mp4",
+          "metadata_path": "/home/runner/work/AI-Shorts/AI-Shorts/output/batch_20261130_141451/mode3/mode3_the_6-hour_css_centering_nightmare_1796048096_metadata.txt",
+          "title": "The 6-Hour CSS Centering Nightmare",
+          "rank": 1,
+          "composite_upload_score": 96.0
+        }
+      },
+      "total_batch_seconds": 59.9
     }
   ],
   "last_updated": "2026-11-10T03:41:28.437558",
