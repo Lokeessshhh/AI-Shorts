@@ -67,7 +67,8 @@
     "quantum banking negative twist",
     "the bizarre reason why your brain loves predicting sports outcomes",
     "the surprising connection between video games and real world emotional resilience",
-    "celebrate or cringe code edition"
+    "celebrate or cringe code edition",
+    "the bizarre reason why we fear missing out on streaming releases"
   ],
   "clipped_youtube_ids": [
     "dNIef2fGLQY",
@@ -4292,6 +4293,36 @@
       },
       "errors": [],
       "total_batch_seconds": 243.0
+    },
+    {
+      "batch_id": "batch_20261130_140748",
+      "timestamp": "2026-11-30T14:07:48.839038",
+      "batch_dir": "/home/runner/work/AI-Shorts/AI-Shorts/output/batch_20261130_140748",
+      "modes_completed": [
+        "mode1_facts"
+      ],
+      "total_videos": 1,
+      "mode1": {
+        "video_path": "/home/runner/work/AI-Shorts/AI-Shorts/output/batch_20261130_140748/mode1_facts/the_bizarre_reason_why_we_fear_missing_o_en_1796047740.mp4",
+        "title": "The Dark Side of FOMO",
+        "source_title": "The Dark Side of FOMO",
+        "source_channel": "AI Shorts Studio",
+        "source_url": "N/A",
+        "duration": 14.11,
+        "viral_score": 90,
+        "status": "SUCCESS",
+        "hook_sentence": "",
+        "metadata_path": "/home/runner/work/AI-Shorts/AI-Shorts/output/batch_20261130_140748/mode1_facts/the_bizarre_reason_why_we_fear_missing_o_en_1796047740_metadata.txt",
+        "is_fallback": false,
+        "topic": "The Bizarre Reason Why We Fear Missing Out on Streaming Releases",
+        "clips_count": 1,
+        "selected_clip": {},
+        "clips": [],
+        "execution_seconds": 82.5
+      },
+      "mode2": {},
+      "errors": [],
+      "total_batch_seconds": 85.3
     }
   ],
   "last_updated": "2026-11-10T03:41:28.437558",
