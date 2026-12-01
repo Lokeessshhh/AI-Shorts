@@ -4539,6 +4539,33 @@
         "Mode 2 Clipper Failed: yt-dlp slice download failed: WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing\nERROR: [youtube] mLf3KYTkGuA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n"
       ],
       "total_batch_seconds": 207.1
+    },
+    {
+      "batch_id": "batch_20261201_215047",
+      "timestamp": "2026-12-01T21:50:47.872373",
+      "batch_dir": "/home/runner/work/AI-Shorts/AI-Shorts/output/batch_20261201_215047",
+      "modes_completed": [
+        "mode3"
+      ],
+      "total_videos": 1,
+      "mode1": {},
+      "mode2": {},
+      "errors": [],
+      "mode3": {
+        "status": "SUCCESS",
+        "title": "CSS Centering Catastrophe",
+        "video_path": "/home/runner/work/AI-Shorts/AI-Shorts/output/batch_20261201_215047/mode3/mode3_css_centering_catastrophe_1796161850.mp4",
+        "metadata_path": "/home/runner/work/AI-Shorts/AI-Shorts/output/batch_20261201_215047/mode3/mode3_css_centering_catastrophe_1796161850_metadata.txt",
+        "duration": 30.5,
+        "selected_clip": {
+          "video_path": "/home/runner/work/AI-Shorts/AI-Shorts/output/batch_20261201_215047/mode3/mode3_css_centering_catastrophe_1796161850.mp4",
+          "metadata_path": "/home/runner/work/AI-Shorts/AI-Shorts/output/batch_20261201_215047/mode3/mode3_css_centering_catastrophe_1796161850_metadata.txt",
+          "title": "CSS Centering Catastrophe",
+          "rank": 1,
+          "composite_upload_score": 96.0
+        }
+      },
+      "total_batch_seconds": 101.3
     }
   ],
   "last_updated": "2026-11-10T03:41:28.437558",
