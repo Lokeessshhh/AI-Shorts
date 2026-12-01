@@ -69,7 +69,8 @@
     "the surprising connection between video games and real world emotional resilience",
     "celebrate or cringe code edition",
     "the bizarre reason why we fear missing out on streaming releases",
-    "the hour css centering nightmare"
+    "the hour css centering nightmare",
+    "the bizarre reason why airport names affect your travel experience"
   ],
   "clipped_youtube_ids": [
     "dNIef2fGLQY",
@@ -4500,6 +4501,44 @@
         "Mode 1 Generation Failed: Topic rejected by quality gate (Score 55/100): Not directly impactful on everyday life; Requires more setup than ideal for a short video"
       ],
       "total_batch_seconds": 8.5
+    },
+    {
+      "batch_id": "batch_20261201_214750",
+      "timestamp": "2026-12-01T21:47:50.883175",
+      "batch_dir": "/home/runner/work/AI-Shorts/AI-Shorts/output/batch_20261201_214750",
+      "modes_completed": [
+        "mode2_fallback"
+      ],
+      "total_videos": 1,
+      "mode1": {},
+      "mode2": {
+        "video_path": "/home/runner/work/AI-Shorts/AI-Shorts/output/batch_20261201_214750/mode2_fallback/the_bizarre_reason_why_airport_names_aff_en_1796161858.mp4",
+        "title": "Airport Names Influence Travel",
+        "source_title": "Airport Names Influence Travel",
+        "source_channel": "Google Trends RSS",
+        "source_url": "N/A",
+        "duration": 20.1,
+        "viral_score": 90,
+        "status": "SUCCESS",
+        "hook_sentence": "",
+        "metadata_path": "/home/runner/work/AI-Shorts/AI-Shorts/output/batch_20261201_214750/mode2_fallback/the_bizarre_reason_why_airport_names_aff_en_1796161858_metadata.txt",
+        "is_fallback": true,
+        "topic": "The Bizarre Reason Why Airport Names Affect Your Travel Experience",
+        "clips_count": 1,
+        "selected_clip": {
+          "video_path": "/home/runner/work/AI-Shorts/AI-Shorts/output/batch_20261201_214750/mode2_fallback/the_bizarre_reason_why_airport_names_aff_en_1796161858.mp4",
+          "metadata_path": "/home/runner/work/AI-Shorts/AI-Shorts/output/batch_20261201_214750/mode2_fallback/the_bizarre_reason_why_airport_names_aff_en_1796161858_metadata.txt",
+          "title": "Airport Names Influence Travel",
+          "rank": 1,
+          "composite_upload_score": 95.0
+        },
+        "clips": [],
+        "execution_seconds": 0.0
+      },
+      "errors": [
+        "Mode 2 Clipper Failed: yt-dlp slice download failed: WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing\nERROR: [youtube] mLf3KYTkGuA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n"
+      ],
+      "total_batch_seconds": 207.1
     }
   ],
   "last_updated": "2026-11-10T03:41:28.437558",
