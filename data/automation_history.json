@@ -71,7 +71,8 @@
     "the bizarre reason why we fear missing out on streaming releases",
     "the hour css centering nightmare",
     "the bizarre reason why airport names affect your travel experience",
-    "the bizarre reason why flooding can actually boost your community resilience"
+    "the bizarre reason why flooding can actually boost your community resilience",
+    "aws oops github gone wild"
   ],
   "clipped_youtube_ids": [
     "dNIef2fGLQY",
@@ -4597,6 +4598,33 @@
       "mode2": {},
       "errors": [],
       "total_batch_seconds": 73.8
+    },
+    {
+      "batch_id": "batch_20261203_025659",
+      "timestamp": "2026-12-03T02:56:59.259163",
+      "batch_dir": "/home/runner/work/AI-Shorts/AI-Shorts/output/batch_20261203_025659",
+      "modes_completed": [
+        "mode3"
+      ],
+      "total_videos": 1,
+      "mode1": {},
+      "mode2": {},
+      "errors": [],
+      "mode3": {
+        "status": "SUCCESS",
+        "title": "AWS Oops: GitHub Gone Wild!",
+        "video_path": "/home/runner/work/AI-Shorts/AI-Shorts/output/batch_20261203_025659/mode3/mode3_aws_oops_github_gone_wild_1796266621.mp4",
+        "metadata_path": "/home/runner/work/AI-Shorts/AI-Shorts/output/batch_20261203_025659/mode3/mode3_aws_oops_github_gone_wild_1796266621_metadata.txt",
+        "duration": 27.1,
+        "selected_clip": {
+          "video_path": "/home/runner/work/AI-Shorts/AI-Shorts/output/batch_20261203_025659/mode3/mode3_aws_oops_github_gone_wild_1796266621.mp4",
+          "metadata_path": "/home/runner/work/AI-Shorts/AI-Shorts/output/batch_20261203_025659/mode3/mode3_aws_oops_github_gone_wild_1796266621_metadata.txt",
+          "title": "AWS Oops: GitHub Gone Wild!",
+          "rank": 1,
+          "composite_upload_score": 96.0
+        }
+      },
+      "total_batch_seconds": 64.0
     }
   ],
   "last_updated": "2026-11-10T03:41:28.437558",
