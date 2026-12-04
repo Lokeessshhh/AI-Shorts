@@ -4894,6 +4894,33 @@
       },
       "errors": [],
       "total_batch_seconds": 188.3
+    },
+    {
+      "batch_id": "batch_20261204_044314",
+      "timestamp": "2026-12-04T04:43:14.266377",
+      "batch_dir": "/home/runner/work/AI-Shorts/AI-Shorts/output/batch_20261204_044314",
+      "modes_completed": [
+        "mode3"
+      ],
+      "total_videos": 1,
+      "mode1": {},
+      "mode2": {},
+      "errors": [],
+      "mode3": {
+        "status": "SUCCESS",
+        "title": "CSS Centering Catastrophe",
+        "video_path": "/home/runner/work/AI-Shorts/AI-Shorts/output/batch_20261204_044314/mode3/mode3_css_centering_catastrophe_1796359396.mp4",
+        "metadata_path": "/home/runner/work/AI-Shorts/AI-Shorts/output/batch_20261204_044314/mode3/mode3_css_centering_catastrophe_1796359396_metadata.txt",
+        "duration": 29.0,
+        "selected_clip": {
+          "video_path": "/home/runner/work/AI-Shorts/AI-Shorts/output/batch_20261204_044314/mode3/mode3_css_centering_catastrophe_1796359396.mp4",
+          "metadata_path": "/home/runner/work/AI-Shorts/AI-Shorts/output/batch_20261204_044314/mode3/mode3_css_centering_catastrophe_1796359396_metadata.txt",
+          "title": "CSS Centering Catastrophe",
+          "rank": 1,
+          "composite_upload_score": 96.0
+        }
+      },
+      "total_batch_seconds": 73.1
     }
   ],
   "last_updated": "2026-11-10T03:41:28.437558",
