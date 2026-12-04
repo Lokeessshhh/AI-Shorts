@@ -74,7 +74,8 @@
     "the bizarre reason why flooding can actually boost your community resilience",
     "aws oops github gone wild",
     "the bizarre reason why your brain loves the nfl playoffs",
-    "the bizarre reason why your shopping cart is like sports game"
+    "the bizarre reason why your shopping cart is like sports game",
+    "urgently chill email madness"
   ],
   "clipped_youtube_ids": [
     "dNIef2fGLQY",
@@ -4952,6 +4953,33 @@
       "mode2": {},
       "errors": [],
       "total_batch_seconds": 86.2
+    },
+    {
+      "batch_id": "batch_20261204_195159",
+      "timestamp": "2026-12-04T19:51:59.470527",
+      "batch_dir": "/home/runner/work/AI-Shorts/AI-Shorts/output/batch_20261204_195159",
+      "modes_completed": [
+        "mode3"
+      ],
+      "total_videos": 1,
+      "mode1": {},
+      "mode2": {},
+      "errors": [],
+      "mode3": {
+        "status": "SUCCESS",
+        "title": "Urgently Chill Email Madness",
+        "video_path": "/home/runner/work/AI-Shorts/AI-Shorts/output/batch_20261204_195159/mode3/mode3_urgently_chill_email_madness_1796413921.mp4",
+        "metadata_path": "/home/runner/work/AI-Shorts/AI-Shorts/output/batch_20261204_195159/mode3/mode3_urgently_chill_email_madness_1796413921_metadata.txt",
+        "duration": 31.9,
+        "selected_clip": {
+          "video_path": "/home/runner/work/AI-Shorts/AI-Shorts/output/batch_20261204_195159/mode3/mode3_urgently_chill_email_madness_1796413921.mp4",
+          "metadata_path": "/home/runner/work/AI-Shorts/AI-Shorts/output/batch_20261204_195159/mode3/mode3_urgently_chill_email_madness_1796413921_metadata.txt",
+          "title": "Urgently Chill Email Madness",
+          "rank": 1,
+          "composite_upload_score": 96.0
+        }
+      },
+      "total_batch_seconds": 62.3
     }
   ],
   "last_updated": "2026-11-10T03:41:28.437558",
