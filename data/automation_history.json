@@ -5508,6 +5508,33 @@
         "Mode 2 Clipper Failed: Virality Scoring Tournament failed across all models. Last error: OpenRouter API error (401): {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
       ],
       "total_batch_seconds": 34.0
+    },
+    {
+      "batch_id": "batch_20261209_171256",
+      "timestamp": "2026-12-09T17:12:56.300870",
+      "batch_dir": "/home/runner/work/AI-Shorts/AI-Shorts/output/batch_20261209_171256",
+      "modes_completed": [
+        "mode3"
+      ],
+      "total_videos": 1,
+      "mode1": {},
+      "mode2": {},
+      "errors": [],
+      "mode3": {
+        "status": "SUCCESS",
+        "title": "Why Programmers Celebrate Deleting Code",
+        "video_path": "/home/runner/work/AI-Shorts/AI-Shorts/output/batch_20261209_171256/mode3/mode3_why_programmers_celebrate_deleting_code_1796836376.mp4",
+        "metadata_path": "/home/runner/work/AI-Shorts/AI-Shorts/output/batch_20261209_171256/mode3/mode3_why_programmers_celebrate_deleting_code_1796836376_metadata.txt",
+        "duration": 29.6,
+        "selected_clip": {
+          "video_path": "/home/runner/work/AI-Shorts/AI-Shorts/output/batch_20261209_171256/mode3/mode3_why_programmers_celebrate_deleting_code_1796836376.mp4",
+          "metadata_path": "/home/runner/work/AI-Shorts/AI-Shorts/output/batch_20261209_171256/mode3/mode3_why_programmers_celebrate_deleting_code_1796836376_metadata.txt",
+          "title": "Why Programmers Celebrate Deleting Code",
+          "rank": 1,
+          "composite_upload_score": 96.0
+        }
+      },
+      "total_batch_seconds": 65.8
     }
   ],
   "last_updated": "2026-11-10T03:41:28.437558",
